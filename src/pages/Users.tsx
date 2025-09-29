@@ -4,10 +4,13 @@
    role: string;
 +  phoneNumber?: string;
    permissions: {
+   }
 @@ .. @@
    const [formData, setFormData] = useState({
      username: '',
      email: '',
+   }
+   )
 +    phoneNumber: '',
      password: '',
      role: 'user',
@@ -15,6 +18,8 @@
      setFormData({
        username: '',
        email: '',
+     }
+     )
 +      phoneNumber: '',
        password: '',
        role: 'user',
@@ -22,6 +27,8 @@
      setFormData({
        username: user.username,
        email: user.email,
+     }
+     )
 +      phoneNumber: user.phoneNumber || '',
        password: '',
        role: user.role,
